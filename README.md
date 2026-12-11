@@ -23,7 +23,7 @@ Cada resposta (Sim/Não) se baseia apenas em evidências presentes no relatório
 - Nota de risco: 8/10 (alto)
 
 ## Principais achados
-- Acesso irrestrito a dados sensíveis (crítico) — todos os funcionários acessam dados de cartão e PII/SPII.
+- Acesso irrestrito a dados sensíveis (crítico) - todos os funcionários acessam dados de cartão e PII/SPII.
 - Dados de cartão sem criptografia (crítico) — aceitos, processados, transmitidos e armazenados sem criptografia.
 - Ausência de backups e de plano de recuperação (alto) — sem backups de dados críticos nem plano.
 - Ativos não inventariados nem classificados (alto).
@@ -36,5 +36,5 @@ Os achados 8 a 12 são apenas lacunas de evidência, não deficiências confirma
 Se a Botium Toys atendesse titulares no Brasil, os mesmos achados valeriam para a LGPD (art. 46, medidas de segurança; art. 48, comunicação de incidentes em 3 dias úteis). O detalhamento está no relatório completo.
 
 ## O que está neste repositório
-relatorio-auditoria-botium-toys.md — relatório completo, com tabelas, achados detalhados, mapeamento NIST/ISO/CIS e plano de ação.
+relatorio-auditoria-botium-toys.md - relatório completo, com tabelas, achados detalhados, mapeamento NIST/ISO/CIS e plano de ação.
 checklist-controles-conformidade.md — tabelas de controles e conformidade preenchidas.

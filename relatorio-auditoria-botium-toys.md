@@ -2,7 +2,7 @@
 
 **Autor:** Gleison Trevisol Furini | **Data:** 18/11/2026 | **Versão:** 1.1 | **Classificação:** Uso em portfólio (cenário fictício)
 
-> Este relatório foi elaborado como atividade prática do Google Cybersecurity Certificate. A Botium Toys é uma empresa fictícia. A análise baseia-se exclusivamente nas informações do cenário fornecido pelo curso.
+>Este relatório foi elaborado como atividade prática do Google Cybersecurity Certificate. A Botium Toys é uma empresa fictícia. A análise baseia-se exclusivamente nas informações do cenário fornecido pelo curso.
 
 ## 1. Resumo executivo
 
@@ -21,7 +21,7 @@ A Botium Toys é uma pequena empresa dos EUA que fabrica e vende brinquedos. Sua
 
 **Escopo:** todo o programa de segurança da Botium Toys, incluindo ativos, processos e procedimentos ligados à implementação de controles e às boas práticas de conformidade.
 
-**Objetivos:** avaliar os ativos existentes; determinar quais controles e práticas de conformidade precisam ser implementados; fornecer à gerência uma visão dos riscos e das possíveis multas decorrentes da postura atual.
+**Objetivos:** avaliar os ativos existentes, determinar quais controles e práticas de conformidade precisam ser implementados, fornecer à gerência uma visão dos riscos e das possíveis multas decorrentes da postura atual.
 
 **Fora do escopo:** testes técnicos (varredura de vulnerabilidades e teste de intrusão) e verificação in loco das evidências.
 
@@ -59,31 +59,31 @@ Cada achado segue o formato: condição, critério, risco e recomendação.
 
 ### Achado 2: Dados de cartão sem criptografia (crítico)
 - **Condição:** dados de cartão são aceitos, processados, transmitidos e armazenados sem criptografia.
-- **Critério:** PCI DSS Req. 3 e 4; GDPR; ISO/IEC 27001:2022 A.8.24.
+- **Critério:** PCI DSS Req. 3 e 4, GDPR, ISO/IEC 27001:2022 A.8.24.
 - **Risco:** exposição direta dos dados em caso de invasão, perda de dispositivo ou interceptação.
 - **Recomendação:** criptografar dados em repouso e em trânsito, com gestão segura de chaves.
 
 ### Achado 3: Ausência de backups e de plano de recuperação de desastres (alto)
 - **Condição:** não há backups de dados críticos nem plano de recuperação.
-- **Critério:** função *Recover* do NIST CSF; ISO/IEC 27001:2022 A.8.13 e A.5.30; CIS Controls v8, controle 11.
+- **Critério:** função *Recover* do NIST CSF; ISO/IEC 27001:2022 A.8.13 e A.5.30, CIS Controls v8, controle 11.
 - **Risco:** perda permanente de dados e paralisação do negócio.
 - **Recomendação:** implantar backups regulares com cópia isolada, testar a restauração e documentar o plano de recuperação.
 
 ### Achado 4: Ativos não inventariados nem classificados (alto)
 - **Condição:** a gestão de ativos é inadequada e o TI não sabe quais ativos estariam em risco.
-- **Critério:** função *Identify* do NIST CSF; ISO/IEC 27001:2022 A.5.9 e A.5.12; CIS Controls v8, controle 1.
+- **Critério:** função *Identify* do NIST CSF, ISO/IEC 27001:2022 A.5.9 e A.5.12, CIS Controls v8, controle 1.
 - **Risco:** impossibilidade de priorizar a proteção e cumprir exigências de proteção de dados.
 - **Recomendação:** criar inventário de ativos, classificar por sensibilidade e importância, e definir responsáveis.
 
 ### Achado 5: Política de senhas fraca e sem gerenciamento centralizado (médio)
 - **Condição:** a política existe, mas é nominal e fora dos padrões atuais. Não há sistema centralizado.
-- **Critério:** PCI DSS Req. 8; ISO/IEC 27001:2022 A.5.17.
+- **Critério:** PCI DSS Req. 8, ISO/IEC 27001:2022 A.5.17.
 - **Risco:** comprometimento de contas por força bruta ou ataque de dicionário.
 - **Recomendação:** atualizar a política, adotar gerenciador centralizado e habilitar MFA onde possível.
 
 ### Achado 6: Ausência de IDS (médio)
 - **Condição:** há firewall e antivírus, mas nenhuma capacidade de detecção de intrusão.
-- **Critério:** função *Detect* do NIST CSF; ISO/IEC 27001:2022 A.8.16; CIS Controls v8, controle 13.
+- **Critério:** função *Detect* do NIST CSF, ISO/IEC 27001:2022 A.8.16, CIS Controls v8, controle 13.
 - **Risco:** invasões podem passar despercebidas por longos períodos.
 - **Recomendação:** implantar IDS/IPS e centralizar logs para monitoramento.
 
@@ -133,7 +133,7 @@ Segurança física adequada, firewall com regras bem definidas, antivírus monit
 
 ## 11. Limitações
 
-Auditoria documental, baseada somente no relatório fornecido. Não houve testes técnicos nem verificação direta das evidências. O cenário é fictício e simplificado. PCI DSS, GDPR e SOC foram avaliados no nível das práticas listadas no modelo, não como certificação formal. As estatísticas de 2026/2027 vêm de relatórios do setor lidos por meio de análises de terceiros — confirmar nos relatórios originais antes de citá-las profissionalmente.
+Auditoria documental, baseada somente no relatório fornecido. Não houve testes técnicos nem verificação direta das evidências. O cenário é fictício e simplificado. PCI DSS, GDPR e SOC foram avaliados no nível das práticas listadas no modelo, não como certificação formal. As estatísticas de 2026/2027 vêm de relatórios do setor lidos por meio de análises de terceiros. Confirmar nos relatórios originais antes de citá-las profissionalmente.
 
 ## 12. Conclusão
 

@@ -30,7 +30,7 @@ Cada resposta (Sim/Não) se baseia apenas em evidências presentes no relatório
 - Política de senhas fraca e sem gerenciamento centralizado (médio).
 - Ausência de IDS (médio).
 - Sistemas legados sem rotina formal (médio).
-Os achados 8 a 12, no relatório completo, são apenas lacunas de evidência, não deficiências confirmadas.
+Os achados 8 a 12 são apenas lacunas de evidência, não deficiências confirmadas.
 
 ## LGPD
 Se a Botium Toys atendesse titulares no Brasil, os mesmos achados valeriam para a LGPD (art. 46, medidas de segurança; art. 48, comunicação de incidentes em 3 dias úteis). O detalhamento está no relatório completo.

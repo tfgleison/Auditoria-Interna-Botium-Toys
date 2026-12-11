@@ -1,4 +1,4 @@
-# Checklist — Controles e Conformidade: Botium Toys
+# Checklist: Controles e Conformidade (Botium Toys)
 
 Fonte: relatório de escopo, metas e avaliação de risco da Botium Toys, fornecido pelo Coursera. Cada resposta se baseia apenas em evidência presente naquele relatório.
 

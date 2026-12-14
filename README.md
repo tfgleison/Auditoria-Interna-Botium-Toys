@@ -4,8 +4,8 @@
 
 Estudo de caso de auditoria interna documental de segurança da informação e conformidade (GRC).
 
-> Atividade do curso 2 do certificado Google de Cybersecurity (*Play It Safe: Manage Security Risks*), transformada em projeto de portfólio (Gleison Trevisol Furini).
-> Cenário fictício de curso, não é auditoria de uma empresa real.
+> Atividade do curso 2 do certificado Google de Cybersecurity (*Play It Safe: Manage Security Risks*), transformada em projeto de portfólio — Gleison Trevisol Furini, estudante de ADS (Unip, Ribeirão Preto).
+> **Cenário fictício de curso, não é auditoria de uma empresa real. Atividade já entregue no Coursera.**
 
 ## Contexto
 
@@ -17,9 +17,9 @@ A gerente de TI solicitou uma auditoria interna para apoiar o crescimento do neg
 
 Os resultados foram tirados do relatório de **escopo, metas e avaliação de risco da Botium Toys**, fornecido pelo Coursera para a atividade. A auditoria aplicou esse relatório às listas de verificação de controles (14) e de conformidade (12 práticas de PCI DSS, GDPR e SOC 1/2), usando o framework NIST CSF.
 
-Cada resposta Sim/Não se baseia apenas em evidência presente naquele relatório. Quando ele não afirma algo, nada foi presumido. A auditoria é documental, fora do escopo ficaram testes técnicos e verificação in loco.
+Cada resposta Sim/Não se baseia apenas em evidência presente naquele relatório. Quando ele não afirma algo, nada foi presumido. A auditoria é documental — fora do escopo ficaram testes técnicos e verificação in loco.
 
-Os achados 8 a 12, no relatório completo, são lacunas de evidência, não deficiências confirmadas no relatório da Botium Toys.
+Os achados 8 a 12, no relatório completo, são lacunas de evidência — não deficiências confirmadas no relatório da Botium Toys.
 
 ## Resultados
 
@@ -31,22 +31,36 @@ Os achados 8 a 12, no relatório completo, são lacunas de evidência, não defi
 
 ## Principais achados
 
-1. **Acesso irrestrito a dados sensíveis (crítico):** todos os funcionários acessam dados de cartão e PII/SPII.
-2. **Dados de cartão sem criptografia (crítico):** aceitos, processados, transmitidos e armazenados sem criptografia.
-3. **Ausência de backups e de plano de recuperação (alto):** sem backups de dados críticos nem plano.
+1. **Acesso irrestrito a dados sensíveis (crítico)** — todos os funcionários acessam dados de cartão e PII/SPII.
+2. **Dados de cartão sem criptografia (crítico)** — aceitos, processados, transmitidos e armazenados sem criptografia.
+3. **Ausência de backups e de plano de recuperação (alto)** — sem backups de dados críticos nem plano.
 4. **Ativos não inventariados nem classificados (alto)**.
 5. **Política de senhas fraca e sem gerenciamento centralizado (médio)**.
 6. **Ausência de IDS (médio)**.
 7. **Sistemas legados sem rotina formal (médio)**.
 
-Os achados 8 a 12, no relatório completo, são lacunas de evidência, não deficiências confirmadas.
+Os achados 8 a 12, no relatório completo, são lacunas de evidência — não deficiências confirmadas.
 
 ## LGPD
 
 Se a Botium Toys atendesse titulares no Brasil, os mesmos achados valeriam para a LGPD: o art. 46 exige medidas de segurança técnicas e administrativas para proteger dados pessoais, e o art. 48 exige comunicação de incidentes à ANPD e aos titulares em 3 dias úteis. Na prática, criptografia, controle de acesso e inventário continuariam críticos, e a empresa precisaria de um plano de resposta com prazos e responsáveis definidos.
 
+## Competências desenvolvidas
+
+Este projeto foi minha primeira auditoria interna completa, do escopo ao plano de ação. O que eu desenvolvi fazendo ele:
+
+- **Avaliação de controles de segurança** — classifiquei 14 controles por categoria (administrativo, técnico, físico) e tipo (preventivo, detectivo, corretivo, dissuasivo), avaliando cada um contra a evidência do relatório de escopo: 7 implementados, 2 deles de forma deficiente.
+- **Análise de conformidade (GRC)** — confrontei a empresa com 12 práticas de PCI DSS, GDPR e SOC 1/2 (4 atendidas), entendendo na prática como cada framework cobra a mesma falha por ângulos diferentes: o acesso irrestrito a dados de cartão reprova ao mesmo tempo no PCI DSS, no GDPR e no SOC.
+- **Trabalho com evidência, não com suposição** — cada Sim/Não do checklist aponta para um trecho do relatório. Quando o relatório não afirmava algo, registrei como lacuna de evidência (achados 8 a 12), não como deficiência confirmada. Essa separação é o que torna um achado defensável.
+- **Priorização por risco** — ordenei os achados por severidade (crítico/alto/médio) e montei um plano de ação com prazos (0–30, 30–90, 90–180 dias), em vez de entregar uma lista plana de problemas. A causa raiz — dados sensíveis sem criptografia e sem controle de acesso — orientou o que vem primeiro.
+- **Mapeamento entre referenciais** — liguei cada lacuna ao NIST CSF (Identify/Protect/Detect/Recover), à ISO/IEC 27001:2022, aos CIS Controls v8 e à regulação aplicável, para a recomendação não ficar solta.
+- **Adaptação para o contexto brasileiro** — traduzi os achados do GDPR para a LGPD (art. 46, medidas de segurança; art. 48, comunicação de incidentes à ANPD em 3 dias úteis), que é a regulação que eu vou encontrar trabalhando no Brasil.
+- **Comunicação de achados** — escrever o relatório para a gerência entender o risco e o que fazer primeiro, incluindo reconhecer os pontos fortes a manter (segurança física, firewall, antivírus monitorado), não só os problemas.
+
+A lição que fica: auditoria não é marcar Sim/Não em um checklist. É ligar cada resposta a uma evidência, priorizar pelo risco e comunicar de um jeito que a decisão aconteça.
+
 ## O que está neste repositório
 
-- `relatorio-auditoria-botium-toys.md`: relatório completo, com tabelas, achados detalhados, mapeamento NIST/ISO/CIS e plano de ação.
-- `checklist-controles-conformidade.md`: tabelas de controles e conformidade preenchidas.
+- `relatorio-auditoria-botium-toys.md` — relatório completo, com tabelas, achados detalhados, mapeamento NIST/ISO/CIS e plano de ação.
+- `checklist-controles-conformidade.md` — tabelas de controles e conformidade preenchidas.
 - Este README é só o resumo. O trabalho está no relatório e no checklist.

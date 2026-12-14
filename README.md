@@ -5,7 +5,7 @@
 Estudo de caso de auditoria interna documental de segurança da informação e conformidade (GRC).
 
 > Atividade do curso 2 do certificado Google de Cybersecurity (*Play It Safe: Manage Security Risks*), transformada em projeto de portfólio (Gleison Trevisol Furini).
-> **Cenário fictício de curso, não é auditoria de uma empresa real. Atividade já entregue no Coursera.**
+> Cenário fictício de curso, não é auditoria de uma empresa real.
 
 ## Contexto
 

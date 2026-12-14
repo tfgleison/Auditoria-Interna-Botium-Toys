@@ -4,7 +4,7 @@
 
 Estudo de caso de auditoria interna documental de segurança da informação e conformidade (GRC).
 
-> Atividade do curso 2 do certificado Google de Cybersecurity (*Play It Safe: Manage Security Risks*), transformada em projeto de portfólio — Gleison Trevisol Furini, estudante de ADS (Unip, Ribeirão Preto).
+> Atividade do curso 2 do certificado Google de Cybersecurity (*Play It Safe: Manage Security Risks*), transformada em projeto de portfólio (Gleison Trevisol Furini).
 > **Cenário fictício de curso, não é auditoria de uma empresa real. Atividade já entregue no Coursera.**
 
 ## Contexto
@@ -17,9 +17,9 @@ A gerente de TI solicitou uma auditoria interna para apoiar o crescimento do neg
 
 Os resultados foram tirados do relatório de **escopo, metas e avaliação de risco da Botium Toys**, fornecido pelo Coursera para a atividade. A auditoria aplicou esse relatório às listas de verificação de controles (14) e de conformidade (12 práticas de PCI DSS, GDPR e SOC 1/2), usando o framework NIST CSF.
 
-Cada resposta Sim/Não se baseia apenas em evidência presente naquele relatório. Quando ele não afirma algo, nada foi presumido. A auditoria é documental — fora do escopo ficaram testes técnicos e verificação in loco.
+Cada resposta Sim/Não se baseia apenas em evidência presente naquele relatório. Quando ele não afirma algo, nada foi presumido. A auditoria é documental, fora do escopo ficaram testes técnicos e verificação in loco.
 
-Os achados 8 a 12, no relatório completo, são lacunas de evidência — não deficiências confirmadas no relatório da Botium Toys.
+Os achados 8 a 12, no relatório completo, são lacunas de evidência, não deficiências confirmadas no relatório da Botium Toys.
 
 ## Resultados
 
@@ -31,15 +31,15 @@ Os achados 8 a 12, no relatório completo, são lacunas de evidência — não d
 
 ## Principais achados
 
-1. **Acesso irrestrito a dados sensíveis (crítico)** — todos os funcionários acessam dados de cartão e PII/SPII.
-2. **Dados de cartão sem criptografia (crítico)** — aceitos, processados, transmitidos e armazenados sem criptografia.
-3. **Ausência de backups e de plano de recuperação (alto)** — sem backups de dados críticos nem plano.
+1. **Acesso irrestrito a dados sensíveis (crítico):** todos os funcionários acessam dados de cartão e PII/SPII.
+2. **Dados de cartão sem criptografia (crítico):** aceitos, processados, transmitidos e armazenados sem criptografia.
+3. **Ausência de backups e de plano de recuperação (alto):** sem backups de dados críticos nem plano.
 4. **Ativos não inventariados nem classificados (alto)**.
 5. **Política de senhas fraca e sem gerenciamento centralizado (médio)**.
 6. **Ausência de IDS (médio)**.
 7. **Sistemas legados sem rotina formal (médio)**.
 
-Os achados 8 a 12, no relatório completo, são lacunas de evidência — não deficiências confirmadas.
+Os achados 8 a 12, no relatório completo, são lacunas de evidência, não deficiências confirmadas.
 
 ## LGPD
 
@@ -47,6 +47,6 @@ Se a Botium Toys atendesse titulares no Brasil, os mesmos achados valeriam para 
 
 ## O que está neste repositório
 
-- `relatorio-auditoria-botium-toys.md` — relatório completo, com tabelas, achados detalhados, mapeamento NIST/ISO/CIS e plano de ação.
-- `checklist-controles-conformidade.md` — tabelas de controles e conformidade preenchidas.
+- `relatorio-auditoria-botium-toys.md`: relatório completo, com tabelas, achados detalhados, mapeamento NIST/ISO/CIS e plano de ação.
+- `checklist-controles-conformidade.md`: tabelas de controles e conformidade preenchidas.
 - Este README é só o resumo. O trabalho está no relatório e no checklist.

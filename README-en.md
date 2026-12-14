@@ -4,9 +4,7 @@
 
 A documented internal audit case study on information security and compliance (GRC).
 
-> Course activity from Course 2 of the Google Cybersecurity Certificate (*Play It Safe: Manage Security Risks*), turned into a portfolio project.
-
-> Fictional course scenario, not an audit of a real company.
+> Course activity from Course 2 of the Google Cybersecurity Certificate (*Play It Safe: Manage Security Risks*), turned into a portfolio project. Fictional course scenario, not an audit of a real company.
 
 ## Context
 

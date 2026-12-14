@@ -4,8 +4,8 @@
 
 Estudo de caso de auditoria interna documental de segurança da informação e conformidade (GRC).
 
-> Atividade do curso 2 do certificado Google de Cybersecurity (*Play It Safe: Manage Security Risks*), transformada em projeto de portfólio — Gleison Trevisol Furini, estudante de ADS (Unip, Ribeirão Preto).
-> **Cenário fictício de curso, não é auditoria de uma empresa real. Atividade já entregue no Coursera.**
+> Atividade do curso 2 do certificado Google de Cybersecurity (*Play It Safe: Manage Security Risks*), transformada em projeto de portfólio.
+> Cenário fictício de curso, não é auditoria de uma empresa real.
 
 ## Contexto
 
@@ -15,11 +15,11 @@ A gerente de TI solicitou uma auditoria interna para apoiar o crescimento do neg
 
 ## De onde vieram os resultados
 
-Os resultados foram tirados do relatório de **escopo, metas e avaliação de risco da Botium Toys**, fornecido pelo Coursera para a atividade. A auditoria aplicou esse relatório às listas de verificação de controles (14) e de conformidade (12 práticas de PCI DSS, GDPR e SOC 1/2), usando o framework NIST CSF.
+Os resultados foram tirados do relatório de escopo, metas e avaliação de risco da Botium Toys, fornecido pelo Coursera para a atividade. A auditoria aplicou esse relatório às listas de verificação de controles (14) e de conformidade (12 práticas de PCI DSS, GDPR e SOC 1/2), usando o framework NIST CSF.
 
-Cada resposta Sim/Não se baseia apenas em evidência presente naquele relatório. Quando ele não afirma algo, nada foi presumido. A auditoria é documental — fora do escopo ficaram testes técnicos e verificação in loco.
+Cada resposta Sim/Não se baseia apenas em evidência presente no relatório. Quando não é afirmado algo, nada foi presumido. A auditoria é documental, fora do escopo ficaram testes técnicos e verificação in loco.
 
-Os achados 8 a 12, no relatório completo, são lacunas de evidência — não deficiências confirmadas no relatório da Botium Toys.
+Os achados 8 a 12, no relatório completo, são lacunas de evidência, não deficiências confirmadas no relatório da Botium Toys.
 
 ## Resultados
 

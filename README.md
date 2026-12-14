@@ -55,10 +55,9 @@ Este projeto foi minha primeira auditoria interna completa, do escopo ao plano d
 - **Adaptação para o contexto brasileiro:** traduzi os achados do GDPR para a LGPD (art. 46, medidas de segurança; art. 48, comunicação de incidentes à ANPD em 3 dias úteis), que é a regulação que eu vou encontrar trabalhando no Brasil.
 - **Comunicação de achados:** escrever o relatório para a gerência entender o risco e o que fazer primeiro, incluindo reconhecer os pontos fortes a manter (segurança física, firewall, antivírus monitorado), não só os problemas.
 
-A lição que fica: auditoria não é marcar Sim/Não em um checklist. É ligar cada resposta a uma evidência, priorizar pelo risco e comunicar de um jeito que a decisão aconteça.
+A lição que fica: Ligar cada resposta a uma evidência, priorizar pelo risco e comunicar de um jeito que a decisão aconteça.
 
 ## O que está neste repositório
 
-- `relatorio-auditoria-botium-toys.md` — relatório completo, com tabelas, achados detalhados, mapeamento NIST/ISO/CIS e plano de ação.
-- `checklist-controles-conformidade.md` — tabelas de controles e conformidade preenchidas.
-- Este README é só o resumo. O trabalho está no relatório e no checklist.
+- `relatorio-auditoria-botium-toys.md`: relatório completo, com tabelas, achados detalhados, mapeamento NIST/ISO/CIS e plano de ação.
+- `checklist-controles-conformidade.md`: tabelas de controles e conformidade preenchidas.

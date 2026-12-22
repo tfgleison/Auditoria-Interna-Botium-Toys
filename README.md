@@ -8,6 +8,14 @@ Estudo de caso de auditoria interna documental de segurança da informação e c
 
 > Cenário fictício de curso, não é auditoria de uma empresa real.
 
+## Por que transformei esta atividade em projeto
+
+A auditoria começou como atividade do curso 2 do certificado Google Cybersecurity. Eu transformei o material em projeto de portfólio porque queria mostrar o processo completo, não só o resultado: escopo, evidências, controles, conformidade, priorização por risco, plano de ação e adaptação dos achados para a LGPD.
+
+## O que aprendi
+
+Auditoria não é entregar uma lista de problemas. A mesma falha pode reprovar a empresa em vários referenciais ao mesmo tempo, como acontece com acesso irrestrito a dados de cartão em PCI DSS, GDPR e SOC. Também aprendi a separar ausência de evidência de evidência de ausência e a priorizar a causa raiz antes dos sintomas.
+
 ## Contexto
 
 A Botium Toys é uma pequena empresa dos EUA que desenvolve e vende brinquedos a partir de uma única unidade física (escritório, vitrine e depósito). Com a expansão das vendas on-line, a equipe de TI enfrenta maior pressão operacional.

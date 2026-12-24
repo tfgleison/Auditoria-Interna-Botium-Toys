@@ -2,11 +2,23 @@
 
 [Versão em português](README.md)
 
-A documented internal audit case study on information security and compliance (GRC).
+Imagine an online store where every employee can access customer card data, and that data moves and is stored without encryption. That was the scenario I found in this audit.
 
-> Course activity from Course 2 of the Google Cybersecurity Certificate (*Play It Safe: Manage Security Risks*), turned into a portfolio project.
+**What I did:** I analyzed the evidence from a fictional company, assessed 14 security controls and 12 compliance practices, identified the most serious risks, and organized an action plan by priority.
 
-> Fictional course scenario, not an audit of a real company.
+**What I found:** only **7 of 14 controls** were implemented, just **4 of 12 compliance practices** were met, and the overall risk score was **8/10**. The most critical problems were unrestricted access to sensitive data and unencrypted card data.
+
+**Why it matters:** a weakness like this can expose customers, lead to fines, and disrupt operations. For anyone reviewing my work, this project shows that I can turn technical evidence into clear decisions: what to fix first, why, and by when.
+
+> Course activity from Course 2 of the Google Cybersecurity Certificate (*Play It Safe: Manage Security Risks*), turned into a portfolio project. Fictional course scenario, not an audit of a real company.
+
+## Why I turned this activity into a project
+
+The audit began as an activity in Course 2 of the Google Cybersecurity Certificate. I turned the material into a portfolio project because I wanted to show the complete process, not just the result: scope, evidence, controls, compliance, risk-based prioritization, an action plan, and adaptation of the findings to Brazil's LGPD.
+
+## What I learned
+
+An audit is not just a list of problems. The same weakness can fail a company under several frameworks at once, as unrestricted access to card data does under PCI DSS, GDPR, and SOC. I also learned to separate absence of evidence from evidence of absence and to prioritize the root cause before the symptoms.
 
 ## Context
 

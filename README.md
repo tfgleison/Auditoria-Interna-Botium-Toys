@@ -2,11 +2,15 @@
 
 [English version](README-en.md)
 
-Estudo de caso de auditoria interna documental de segurança da informação e conformidade (GRC).
+Imagine uma loja on-line em que todos os funcionários conseguem acessar dados de cartão dos clientes, e esses dados circulam e ficam guardados sem criptografia. Foi esse o cenário que encontrei nesta auditoria.
 
-> Atividade do curso 2 do certificado Google de Cybersecurity (*Play It Safe: Manage Security Risks*), transformada em projeto de portfólio.
+**O que eu fiz:** analisei as evidências de uma empresa fictícia, avaliei 14 controles de segurança e 12 práticas de conformidade, identifiquei os riscos mais graves e organizei um plano de ação por prioridade.
 
-> Cenário fictício de curso, não é auditoria de uma empresa real.
+**O que encontrei:** apenas **7 de 14 controles** estavam implementados, só **4 de 12 práticas de conformidade** eram atendidas e o risco geral ficou em **8/10**. Os problemas mais críticos eram acesso irrestrito a dados sensíveis e dados de cartão sem criptografia.
+
+**Por que isso importa:** uma falha assim pode expor clientes, gerar multas e interromper a operação. Para quem avalia meu trabalho, o projeto mostra que eu consigo transformar evidências técnicas em decisões claras: o que corrigir primeiro, por quê e em que prazo.
+
+> Atividade do curso 2 do certificado Google de Cybersecurity (*Play It Safe: Manage Security Risks*), transformada em projeto de portfólio. Cenário fictício de curso, não é auditoria de uma empresa real.
 
 ## Por que transformei esta atividade em projeto
 
